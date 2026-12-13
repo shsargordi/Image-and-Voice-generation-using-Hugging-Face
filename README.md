@@ -68,4 +68,10 @@ The notebook demonstrates:
 * Timestamp-based transcription
 * Meeting transcript generation for later summarization with LLMs
 
+---
 
+## Author
+
+**Shima Sargordi**, AI / ML Engineer, Montreal
+
+[Website](https://shsargordi.github.io) | [LinkedIn](https://www.linkedin.com/in/shima-sargordi-6486597a) | [GitHub](https://github.com/shsargordi)
